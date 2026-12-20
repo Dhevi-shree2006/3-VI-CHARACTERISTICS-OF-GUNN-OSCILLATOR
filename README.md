@@ -53,19 +53,35 @@ In a Gunn Oscillator, the Gunn diode is placed in a resonant cavity. In this cas
 
 *Note: After tuning the Gunn source, the procedure for VSWR & Impedance measurement depthof PIN modulator.*
 
-**B.Observation: ( Include your own Table relevant to the Experiment)** (Include Tabulation Part)
+**B.Observation:**
 
-**C.Analysis of Results: (Write your own)**
+<img width="1041" height="473" alt="image" src="https://github.com/user-attachments/assets/72962d1b-264d-4a40-b851-cb74bdbd9ce4" />
 
-(Include sample calculations/Display/plot/typical graph)
+<img width="771" height="1028" alt="image" src="https://github.com/user-attachments/assets/b4cb6819-5413-4176-89e6-7d693ba3d401" />
 
-**D.Conclusions: (Write  your Own)**
+
+
+**C.Analysis of Results:**
+
+The I–V characteristics showed a distinct negative resistance region, confirming Gunn effect operation, and the measured frequency and power output increased with appropriate biasing, validating the diode’s microwave generation behavior.
+
+**D.Conclusions:**
+
+The experiment confirmed Gunn diode operation through its negative resistance region and showed that proper biasing enables stable microwave frequency and power generation. Precautions: Check the connections before switching on the kit. • Connections should be done properly. • Observation should be taken properly.
 
 **Precautions:**
 
 •	Check the connections before switching on the kit.
+
 •	Connections should be done properly.
+
 •	Observation should be taken properly.
 
 **Result:**
+
+The I–V characteristics showed a distinct negative resistance region, confirming Gunn effect operation, and the measured frequency and power output increased with appropriate biasing, validating the diode’s microwave generation behavior.
+
+• Connections should be done properly.
+
+• Observation should be taken properly.
 
